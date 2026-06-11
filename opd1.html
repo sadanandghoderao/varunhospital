@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hospital OPD</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+*{box-sizing:border-box}
+body{
+    margin:0;
+    font-family:Segoe UI,Arial,sans-serif;
+    background:#f2f4f8;
+    font-size:12px;
+}
+
+/* HEADER */
+.header{
+    background:#0b6aa2;
+    color:#fff;
+    padding:8px 15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.header .menu span{
+    margin:0 10px;
+}
+.header .right{
+    font-size:12px;
+}
+
+/* STATUS BUTTONS */
+.status{
+    background:#e7f0f9;
+    padding:6px 10px;
+    display:flex;
+    gap:6px;
+    flex-wrap:wrap;
+}
+.status button{
+    background:#0b6aa2;
+    color:#fff;
+    border:none;
+    padding:5px 10px;
+    border-radius:4px;
+    font-size:11px;
+}
+
+/* FORM CONTAINER */
+.container{
+    background:#fff;
+    margin:10px;
+    padding:10px;
+    border-radius:4px;
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns: repeat(8,1fr);
+    gap:6px;
+}
+label{
+    font-weight:600;
+    font-size:11px;
+}
+input,select{
+    width:100%;
+    padding:5px;
+    font-size:11px;
+}
+.span2{grid-column:span 2}
+.span3{grid-column:span 3}
+.span4{grid-column:span 4}
+
+.uhid{
+    color:#0b6aa2;
+    font-weight:bold;
+}
+
+/* FOOTER */
+.footer{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:10px;
+}
+.footer button{
+    background:#0b6aa2;
+    color:#fff;
+    border:none;
+    padding:7px 14px;
+    border-radius:4px;
+}
+.small{
+    background:#6c757d;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+    <div class="menu">
+        <strong>YOUR LOGO HERE</strong>
+        <span>Dashboard</span>
+        <span>Reception</span>
+        <span>OPD</span>
+        <span>Counseling</span>
+        <span>OT</span>
+        <span>Others</span>
+    </div>
+    <div class="right">
+        04:35:14 PM &nbsp; 09/01/2026 &nbsp; Admin | EYE HOSPITAL
+    </div>
+</div>
+
+<!-- STATUS -->
+<div class="status">
+    <button>Overall</button>
+    <button>To Be Seen</button>
+    <button>Already Seen</button>
+    <button>Hold</button>
+    <button>Not Reported</button>
+    <button>Follow-Up's</button>
+    <button>Advice</button>
+    <button>Register Patient</button>
+    <button>Online</button>
+    <button>Cancel Appt</button>
+</div>
+
+<!-- FORM -->
+<div class="container">
+
+<div class="grid">
+
+<div class="span2">
+<label>UHID</label>
+<div class="uhid">NEH672810</div>
+</div>
+
+<div>
+<label>Select Doctor</label>
+<select><option>Dr (Doctor2)</option></select>
+</div>
+
+<div>
+<label>Title</label>
+<select><option>Mr</option></select>
+</div>
+
+<div>
+<label>First Name</label>
+<input value="YASH">
+</div>
+
+<div>
+<label>Middle Name</label>
+<input value="SUSHIL">
+</div>
+
+<div>
+<label>Last Name</label>
+<input value="YADAV">
+</div>
+
+<div>
+<label>Gender</label>
+<select><option>Male</option></select>
+</div>
+
+<div>
+<label>Mobile Number</label>
+<input value="9579915557">
+</div>
+
+<div>
+<label>Alternate/Emergency Number</label>
+<input>
+</div>
+
+<div>
+<label>Email</label>
+<input>
+</div>
+
+<div>
+<label>Date of Birth</label>
+<input type="date" value="1990-02-10">
+</div>
+
+<div>
+<label>Age</label>
+<input value="35">
+</div>
+
+<div class="span2">
+<label>Area/Address</label>
+<input value="PUNE">
+</div>
+
+<div>
+<label>City/State</label>
+<input value="PUNE">
+</div>
+
+<div>
+<label>Category</label>
+<select><option>ICICI Lombard</option></select>
+</div>
+
+<div>
+<label>Remarks</label>
+<input>
+</div>
+
+<div>
+<label>Visit Type</label>
+<select>
+<option>FRESH</option>
+<option>POST OP DAY1</option>
+<option>SHORT FU</option>
+<option>LONG FU</option>
+</select>
+</div>
+
+<div>
+<label>Tag Patient</label>
+<select><option>Select Infection</option></select>
+</div>
+
+<div>
+<label>Allergic to any Medicine</label>
+<select><option>Not Aware of</option></select>
+</div>
+
+<div>
+<label>Referral Source</label>
+<input>
+</div>
+
+<div>
+<label>Appointment Date</label>
+<input type="date" value="2026-01-09">
+</div>
+
+<div>
+<label>Appointment Time</label>
+<input type="time">
+</div>
+
+<div class="span2">
+<label>Select Photo</label>
+<input type="file">
+</div>
+
+</div>
+
+<div class="footer">
+<div>
+<input type="checkbox"> Send SMS to Patient
+<input type="checkbox"> Doctor
+&nbsp;&nbsp;
+<input type="checkbox"> Send Email to Patient
+<input type="checkbox"> Doctor
+</div>
+
+<div>
+<button class="small">PIN</button>
+<button>Register Patient</button>
+</div>
+</div>
+
+</div>
+
+</body>
+</html>
